@@ -6,8 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
+    "ip": "amethysgmd-XTO0.aternos.me:33402
+",
+    "port": 33402,
     "version": "",
     "try-creative": false
   },
